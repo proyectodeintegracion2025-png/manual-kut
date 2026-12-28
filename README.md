@@ -1,2 +1,2 @@
-índice.html por index.html.
+indice.html por index.html.
 Repositorio manual-kut
