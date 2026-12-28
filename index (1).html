@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Familia KUT | Manual interactivo VS</title>
+<style>
+:root{--bg:#0b1020;--panel:#151e34;--panel2:#1c2945;--gold:#f5c451;--red:#d94b4b;--text:#f5f7fb;--muted:#b9c4d8;--line:#34435f}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at top,#263451 0,#0b1020 55%);color:var(--text);font:16px/1.55 Arial,Helvetica,sans-serif}
+header{padding:34px 18px 24px;text-align:center;border-bottom:1px solid var(--line);background:linear-gradient(120deg,#101a30dd,#381d26dd)}
+.kicker{color:var(--gold);font-weight:bold;letter-spacing:3px;font-size:.8rem}
+h1{font-size:clamp(2rem,6vw,3.6rem);margin:8px 0;color:#fff;text-shadow:0 3px 18px #000}
+header p{color:var(--muted);max-width:760px;margin:0 auto}
+main{max-width:1050px;margin:auto;padding:22px 16px 60px}
+.notice{background:#392e18;border:1px solid #8d7132;padding:14px 16px;border-radius:14px;margin:16px 0 24px}
+h2{color:var(--gold);font-size:1.45rem;margin:28px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.day{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:15px;padding:16px}
+.day h3{margin:0 0 8px;color:var(--gold);font-size:1.18rem}
+.day p{margin:6px 0;color:var(--muted)}
+details{background:var(--panel);border:1px solid var(--line);border-radius:12px;margin:9px 0;overflow:hidden}
+summary{cursor:pointer;padding:15px 17px;font-weight:bold;list-style:none;position:relative;padding-right:44px}
+summary::-webkit-details-marker{display:none}summary:after{content:"＋";position:absolute;right:17px;color:var(--gold);font-size:1.2rem}
+details[open] summary:after{content:"−"}
+.answer{padding:0 17px 16px;color:var(--muted)}
+.answer strong{color:#fff}
+table{width:100%;border-collapse:collapse;background:var(--panel);border-radius:12px;overflow:hidden}
+th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line)}
+th{color:var(--gold);background:#202d49}td{color:var(--muted)}
+footer{text-align:center;color:var(--muted);padding:24px;border-top:1px solid var(--line)}
+.tag{display:inline-block;background:#573c1b;color:#ffe19a;border-radius:30px;padding:3px 10px;font-size:.8rem;font-weight:bold}
+.small{font-size:.9rem;color:var(--muted)}
+@media(max-width:600px){th,td{padding:9px 7px;font-size:.88rem}main{padding:16px 12px 40px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="kicker">ROUTER REDEMPTION · FAMILIA KUT</div>
+ <h1>MANUAL VS INTERACTIVO</h1>
+ <p>Guía de consulta rápida para organizar recursos, revisar cada fase y conocer los horarios de reinicio. Toca cada pregunta para ver la respuesta.</p>
+</header>
+<main>
+ <div class="notice"><strong>⚔ REGLA DE ORO KUT</strong><br> No gastes aceleradores, fragmentos, tickets ni latas de resistencia fuera de su día asignado. Acumular durante la semana permite concentrar el puntaje cuando corresponde.</div>
+
+ <h2>📅 Calendario de recursos</h2>
+ <div class="grid">
+  <section class="day"><h3>🛰 LUNES · Fase 1</h3><p><span class="tag">Exploración radar</span></p><p>Resistencia y misiones de radar.</p><p>Fichas / cajas de EXP SSR y SR: también lunes.</p></section>
+  <section class="day"><h3>🏗 MARTES · Fase 2</h3><p><span class="tag">Construcción de base</span></p><p>Tickets de reclutamiento de supervivientes y aceleradores de construcción.</p></section>
+  <section class="day"><h3>🔬 MIÉRCOLES</h3><p><span class="tag">Investigación</span></p><p>Aceleradores de investigación y datos / cajas tecnológicas.</p></section>
+  <section class="day"><h3>💎 JUEVES · Fase 4</h3><p><span class="tag">Fragmentos</span></p><p>Fragmentos UR (máxima prioridad), SSR y SR. También fichas / cajas de EXP SSR y SR.</p></section>
+  <section class="day"><h3>⚔ VIERNES</h3><p><span class="tag">Entrenamiento</span></p><p>Aceleradores de entrenamiento de soldados. Apoyo: aceleradores de construcción e investigación según el calendario.</p></section>
+  <section class="day"><h3>🩺 SÁBADO · Fase 6</h3><p><span class="tag">Curación</span></p><p>Aceleradores de curación de soldados. Día de apoyo para construcción, investigación y entrenamiento.</p></section>
+ </div>
+
+ <h2>❓ Preguntas frecuentes</h2>
+ <details><summary>¿Cuánto dura el evento VS?</summary><div class="answer">La competencia dura <strong>6 días, de lunes a sábado</strong>. Cada fase diaria cierra a las 00:00, hora del servidor, según el manual.</div></details>
+ <details><summary>¿Qué día se utilizan las misiones de radar y la resistencia?</summary><div class="answer">El <strong>lunes</strong>, durante la fase de exploración radar. Guarda las latas de resistencia y completa las misiones de radar ese día.</div></details>
+ <details><summary>¿Cuándo debo utilizar las fichas o cajas de EXP SSR y SR?</summary><div class="answer">El calendario indica <strong>lunes y jueves</strong>. Guárdalas el resto de la semana para aprovechar esos días.</div></details>
+ <details><summary>¿Qué día se utilizan los tickets de reclutamiento de supervivientes?</summary><div class="answer">El <strong>martes</strong>, durante la fase de construcción de base.</div></details>
+ <details><summary>¿Cuándo debo gastar los aceleradores de construcción?</summary><div class="answer">El <strong>martes</strong> es su día principal de uso. El calendario también los señala como apoyo para viernes y sábado.</div></details>
+ <details><summary>¿Qué día corresponden los aceleradores de investigación y los datos o cajas tecnológicas?</summary><div class="answer">El <strong>miércoles</strong> es el día principal. El calendario también indica apoyo para viernes y sábado.</div></details>
+ <details><summary>¿Cuándo se utilizan los fragmentos UR, SSR y SR?</summary><div class="answer">El <strong>jueves</strong>. Los fragmentos UR tienen máxima prioridad, por lo que conviene reservarlos para esa fase.</div></details>
+ <details><summary>¿Qué día debo utilizar los aceleradores de entrenamiento de soldados?</summary><div class="answer">El <strong>viernes</strong>. El calendario señala el sábado como día de apoyo.</div></details>
+ <details><summary>¿Cuándo se utilizan los aceleradores de curación?</summary><div class="answer">El <strong>sábado</strong>, durante la sexta y última fase del evento.</div></details>
+ <details><summary>¿Puedo gastar recursos antes de su día asignado?</summary><div class="answer">La regla de oro de KUT es <strong>no gastarlos fuera del día asignado</strong>. Acumularlos permite concentrar el puntaje cuando esos recursos cuentan.</div></details>
+ <details><summary>¿Qué necesito para desbloquear los cofres 4 al 9?</summary><div class="answer">Tener investigada la rama <strong>Tecnología de Competición de la Alianza</strong>. El manual también indica como requisitos un Cuartel General nivel 10 o superior y al menos 20 miembros activos.</div></details>
+ <details><summary>¿A qué hora debo terminar mis actividades antes del reinicio?</summary><div class="answer">La referencia comunicada para la alianza es <strong>22:00 en el horario general del juego</strong> y <strong>23:00 en Chile (Santiago)</strong>. Consulta la tabla internacional y verifica siempre el reloj del servidor.</div></details>
+
+ <h2>🌍 Horario internacional de reinicio</h2>
+ <p class="small">Referencia del manual: reinicio general del juego a las 22:00. Las horas locales son aproximadas para las ciudades indicadas y pueden cambiar por ajustes estacionales.</p>
+ <table><thead><tr><th>País / ciudad</th><th>Hora local</th><th>País / ciudad</th><th>Hora local</th></tr></thead><tbody>
+ <tr><td>Chile – Santiago</td><td>23:00</td><td>Colombia – Bogotá</td><td>21:00</td></tr>
+ <tr><td>Perú – Lima</td><td>21:00</td><td>México – Ciudad de México</td><td>20:00</td></tr>
+ <tr><td>Brasil – São Paulo</td><td>23:00</td><td>Turquía – Estambul</td><td>05:00 (+1 día)</td></tr>
+ <tr><td>Arabia Saudita – Riad</td><td>05:00 (+1 día)</td><td>Alemania – Berlín</td><td>03:00 (+1 día)</td></tr>
+ <tr><td>Francia – París</td><td>03:00 (+1 día)</td><td>Italia – Roma</td><td>03:00 (+1 día)</td></tr>
+ <tr><td>Albania – Tirana</td><td>03:00 (+1 día)</td><td>Irán – Teherán</td><td>05:30 (+1 día)</td></tr>
+ <tr><td>Reino Unido – Londres</td><td>02:00 (+1 día)</td><td>Japón – Tokio</td><td>11:00 (+1 día)</td></tr>
+ </tbody></table>
+ <h2>🛡 Reglas generales</h2>
+ <details><summary>¿Cuáles son los requisitos de participación?</summary><div class="answer">Cuartel General (CG) nivel <strong>10 o superior</strong> y un mínimo de <strong>20 miembros activos</strong> en la alianza.</div></details>
+ <details><summary>¿Qué permite desbloquear los cofres 4 al 9?</summary><div class="answer">Investigar la rama <strong>Tecnología de Competición de la Alianza</strong>.</div></details>
+ <details><summary>¿Qué significa “+1 día” en los horarios?</summary><div class="answer">Que el reinicio ocurre al día siguiente en ese país.</div></details>
+ <div class="notice"><strong>¡COORDINADOS EN TODOS LOS PAÍSES, AVANZAMOS COMO UNA SOLA FAMILIA KUT!</strong><br>Guarda cada recurso para su fase correspondiente, revisa el horario de cierre y participa todos los días.</div>
+</main>
+<footer>FAMILIA KUT · Manual VS interactivo · Consulta siempre el reloj del juego para confirmar el reinicio.</footer>
+</body></html>
